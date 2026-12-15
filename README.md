@@ -1,2 +1,8 @@
-# cybersecurity-journey
-My hands-on cybersecurity learning: labs, notes and write-ups
+# Cybersecurity Journey
+Hands-on notes, labs and write-ups as I build my skills in penetration testing and security.
+## Focus areas
+- Network and web application security
+- Kali Linux and common pentesting tools
+- Platforms: TryHackMe, Hack The Box (retired machines only)
+## Progress log
+- Dec 2026: Set up VMware and Kali Linux lab
