@@ -1,0 +1,6 @@
+*.log
+*.pcap
+*.key
+id_*
+.env
+loot/
