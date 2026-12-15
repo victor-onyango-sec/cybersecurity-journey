@@ -8,3 +8,5 @@ Hands-on notes, labs and write-ups as I build my skills in penetration testing a
 - Dec 2026: Set up VMware and Kali Linux lab
 ## Contact Me
 - via linkedIn https://www.linkedin.com/in/victor-oluoch-b1585a218/
+## Latest notes
+- [Lab Build: Isolated Kali Environment for Offensive Testing and Defensive Analysis](notes/2026-12-15-kali-lab-build.md)
