@@ -25,3 +25,22 @@ Apply least privilege with chmod 600 or 640, set a restrictive umask and limit s
 
 ## What I learned
 Permissions are a first-line access control, and sudo should be used only for the one command that needs it
+
+## Commands and output
+```bash
+mkdir -p ~/clients/TestClient/{scope,recon,scans,evidence,report}
+cd ~/clients/TestClient/scope
+echo "In scope: 10.10.10.5 (lab machine only)" > scope.txt
+
+ls -l scope.txt
+-rw-rw-r-- 1 kali kali 40 Dec 15 06:38 scope.txt    # default: group and others can read
+
+chmod 600 scope.txt
+ls -l scope.txt
+-rw------- 1 kali kali 40 Dec 15 06:38 scope.txt    # now owner-only
+
+whoami
+kali
+sudo whoami
+root                                                # sudo runs one command as administrator
+```
