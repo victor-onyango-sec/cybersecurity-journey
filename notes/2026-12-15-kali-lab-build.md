@@ -1,6 +1,6 @@
 # Lab Build: Isolated Kali Linux Environment for Offensive Testing and Defensive Analysis
 
-**Date:** 2026-12-15 | **Platform:** VMware Workstation Pro on Windows 11 | **Guest:** Kali Linux (rolling), full toolset
+**Date:** 2026-12-15 | **Platform:** VMware Workstation Pro on Windows 11 | **Guest:** Kali Linux (rolling), core tool bundles
 
 ## Objective
 Build a controlled, repeatable environment for authorised testing, and for studying the same activity from the defender's side: what an attack looks like, what evidence it leaves, and which controls stop it. Targets are limited to TryHackMe and intentionally vulnerable VMs of my own.
@@ -13,13 +13,13 @@ Build a controlled, repeatable environment for authorised testing, and for study
 | Guest | Kali Linux (rolling), official image sourced from kali.org |
 | VM resources | 4 GB RAM, 2 processors × 2 cores (4 vCPUs) |
 | Networking | NAT, so the guest is not directly exposed to the local network |
-| Toolset | kali-linux-everything (2,083 packages, about 10.5 GB download) |
+| Toolset | Kali core tool bundles (kali-tools-top10 and selected category groups); one large optional exploit-archive package skipped to conserve bandwidth |
 
 ## Build summary
 1. Validated host capacity and confirmed virtualisation support before provisioning
 2. Deployed the official Kali VMware image and sized the VM for an 8 GB host
 3. Updated the base system before adding tooling, to avoid dependency conflicts
-4. Installing the complete toolset, plus the guest tools package for display and input integration
+4. Installed the core Kali tool bundles, plus the guest tools package for display and input integration
 
 ## Issues and root-cause analysis
 | Symptom | Root cause | Resolution |
