@@ -4,3 +4,4 @@ Daily hands-on rooms, December 2026. Each entry covers the objective, my method,
 
 | Day | Topic | Note |
 |---|---|---|
+| 12 | Last Cookie Standing (race conditions) | [note](day-12-last-cookie-standing.md) |
