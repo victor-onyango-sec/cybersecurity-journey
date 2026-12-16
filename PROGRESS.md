@@ -3,3 +3,4 @@
 | Date | Platform | Room | Difficulty | Tools |
 |---|---|---|---|---|
 | 2026-12-15 | own lab | [Linux fundamentals - files and permissions](labs/2026-12-15-linux-fundamentals---files-and-permissions.md) | Foundational | bash, ls, cd, mkdir, cp, mv, grep, chmod, sudo |
+| 2026-12-15 | own lab | [Passive reconnaissance - WHOIS, DNS and email security](labs/2026-12-15-passive-reconnaissance-whois-dns-and-email-security.md) | Foundational | whois, dig |
