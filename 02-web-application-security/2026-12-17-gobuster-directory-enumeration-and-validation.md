@@ -355,3 +355,65 @@ The following screenshots were captured directly from the Kali Linux terminal du
 ### 12.3 Direct Test File Access
 
 ![Direct test file validation](evidence/03-uploaded-test-file-validation.png)
+
+
+## 13. EXTENDED EXERCISE: CUSTOM WORDLIST AND FILE EXTENSION ENUMERATION
+
+### 13.1 Objective
+
+The assessment was extended to identify files using a custom wordlist and Gobuster extension testing.
+
+### 13.2 Custom Wordlist
+
+Location: `~/recon-lab/web/file-paths.txt`
+
+Entries:
+
+- `admin/index`
+- `uploads/readme`
+- `documents/index`
+
+### 13.3 Command Executed
+
+```bash
+gobuster dir -u http://127.0.0.1:8000 -w ~/recon-lab/web/file-paths.txt -x html,txt,php
+```
+
+The `-x` option tests the specified extensions against the supplied wordlist entries.
+
+### 13.4 Results
+
+| Discovered path | HTTP status | Response size |
+|---|---:|---:|
+| `/admin/index.html` | 200 | 16 bytes |
+| `/uploads/readme.txt` | 200 | 17 bytes |
+
+Both resources were independently validated using curl in the local lab.
+
+The admin path returned the deliberately created test page. The uploads path returned the deliberately created text file. No matching documents/index file was discovered.
+
+These results demonstrate resource discovery and accessibility, not an authentication bypass or an exploitable vulnerability.
+
+### 13.5 Evidence and Integrity
+
+Raw scan output:
+
+`evidence/2026-12-18-custom-wordlist-extension-scan.txt`
+
+SHA-256:
+
+`1e47dca2900ffa3242471ce32f04c37fd3d281819b44f8f9447e7eb7c3a8a0a2`
+
+The repository copy was verified against the original local evidence file using SHA-256.
+
+### 13.6 Learning Outcomes
+
+This exercise developed practical skills in:
+
+1. Creating targeted custom wordlists.
+2. Using Gobuster extension enumeration.
+3. Interpreting HTTP 200 responses accurately.
+4. Independently validating discovered resources.
+5. Preserving scan output and checking evidence integrity.
+
+All testing remained restricted to the authorised local lab at `127.0.0.1`.
